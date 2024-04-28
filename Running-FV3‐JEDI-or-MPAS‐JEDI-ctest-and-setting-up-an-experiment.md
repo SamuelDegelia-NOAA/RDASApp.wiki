@@ -1,7 +1,7 @@
 # Running FV3-JEDI or MPAS-JEDI ctest and setting up an experiment
 ### Currently supported platforms
 * NOAA RDHPCS Hera
-* NOAA RDHPCS Orion (coming soon)
+* NOAA RDHPCS Orion
 
 ### Currently supported dycores
 * FV3
