@@ -40,7 +40,7 @@ tail -f jedi.log
 ```
 Where `$platform` is one of the supported options `orion` or `hera`, `dycore` is one of `fv3` or `mpas`, and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature.yaml`.
 
-### Visualizing Fv3-JEDI results (currently only for FV3-JEDI)
+### Visualizing FV3-JEDI results (currently only for FV3-JEDI)
 A simple python script was created for demonstration purposes to visualize the single ob output (results from `sbatch run_fv3jedi_hera.sh testinput/msonet_singleob_airTemperature.yaml`). You can use this as a guide for visualizing your own results.
 ```
 cd rundir-rrfs_fv3jedi_hyb_2022052619
