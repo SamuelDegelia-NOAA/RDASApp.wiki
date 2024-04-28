@@ -46,6 +46,6 @@ A simple python script was created for demonstration purposes to visualize the s
 cd rundir-rrfs_fv3jedi_hyb_2022052619
 module use RDASApp/modulefiles
 module load EVA/$platform
-python fv3jedi-increment.py
+python fv3jedi-increment.py # Enable the 'cartopy.config' setting based on platform at the top of the script
 ```
 Please note that sometimes you may have to run `module load EVA/$platform` twice. It should show (eva) to denote that the EVA conda environment has been activated.
