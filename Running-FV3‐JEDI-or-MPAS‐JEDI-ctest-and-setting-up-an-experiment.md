@@ -38,7 +38,7 @@ In your newly created experiment directory, you will have a run script `run_${dy
 sbatch run_${dycore}jedi_${platform}.sh $inputYaml
 tail -f jedi.log
 ```
-Where `$platform` is one of the supported options `orion` or `hera`, `dycore` is one of `fv3` or `mpas`, and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`.
+Where `$platform` is one of the supported options `orion` or `hera`, `$dycore` is one of `fv3` or `mpas`, and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`.
 
 ### Visualizing results (currently only for FV3-JEDI)
 Simple scripts were created for demonstration purposes to visualize the single ob output (results from `sbatch run_${dycore}jedi_${platform}.sh testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`). Please be sure to edit the setting at the top of the python script (line beginning with `cartopy.config['data_dir']=..`.) based on your platform. For example, to plot results for FV3-JEDI: 
