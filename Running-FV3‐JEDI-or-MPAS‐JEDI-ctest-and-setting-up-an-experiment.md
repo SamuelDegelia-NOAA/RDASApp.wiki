@@ -60,7 +60,7 @@ module load EVA/$platform
 python fv3jedi_increment_singleob.py 
 ```
 
-An example plotting script is also included to plot increments for the full domain (i.e., not for single observation tests). For example, to plot LETKF results: 
+An example plotting script is also included to plot increments for the full domain (i.e., not for single observation tests). Please note that the User Input section of the `fv3jedi_increment_fulldom.py` script needs to be edited whether you are plotting LETKF or variational-based results (either hybrid of EnVar). For example, to plot LETKF results: 
 ```
 cd rundir-rrfs_fv3jedi_letkf_2022052619
 module use RDASApp/modulefiles
