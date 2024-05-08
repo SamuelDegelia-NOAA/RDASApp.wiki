@@ -52,11 +52,20 @@ tail -f jedi.log
 Where `$platform` is one of the supported options `orion` or `hera`, `$dycore` is one of `fv3` or `mpas`, and `$inputYaml` is a yaml like the one provided in the test case `testinput/rrfs_fv3jedi_hyb_2022052619.yaml` or `testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`.
 
 ### Visualizing results
-Simple scripts were created for demonstration purposes to visualize the single ob output (results from `sbatch run_${dycore}jedi_${platform}.sh testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`). For example, to plot results for FV3-JEDI: 
+Simple scripts were created for demonstration purposes to visualize the single observation output (results from `sbatch run_${dycore}jedi_${platform}.sh testinput/msonet_singleob_airTemperature_${dycore}jedi.yaml`). For example, to plot single observation experiment results for FV3-JEDI: 
 ```
 cd rundir-rrfs_fv3jedi_hyb_2022052619
 module use RDASApp/modulefiles
 module load EVA/$platform
-python fv3jedi-increment.py 
+python fv3jedi_increment_singleob.py 
 ```
+
+An example plotting script is also included to plot increments for the full domain (i.e., not for single observation tests). For example, to plot LETKF results: 
+```
+cd rundir-rrfs_fv3jedi_letkf_2022052619
+module use RDASApp/modulefiles
+module load EVA/$platform
+python fv3jedi_increment_fulldom.py
+```
+
 Please note that sometimes you may have to run `module load EVA/$platform` twice. It should show (eva) to denote that the EVA conda environment has been activated. You can use this as a guide for visualizing your own results. 
