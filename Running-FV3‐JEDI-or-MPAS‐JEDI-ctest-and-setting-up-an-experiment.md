@@ -26,12 +26,13 @@ Three environmental files are available: `hera.intel.lua  hercules.intel.lua  or
 export SLURM_ACCOUNT=$account # for tcsh use: setenv SLURM_ACCOUNT $account
 cd RDASApp/build
 ctest -VV -R rrfs_fv3jedi_hyb_2022052619
+ctest -VV -R rrfs_fv3jedi_letkf_2022052619
 ctest -VV -R rrfs_mpasjedi_2022052619_Ens3Dvar
 ```
 Where `$account` is the slurm resource account (e.g., `fv3-cam`, `da-cpu`, etc.).
 
 ### Getting test case data
-When you build using the `-r` option, it will copy the staged RRFS JEDI data to the following paths. More experiments will be added in the future.
+When you build using the `-r` option, it will copy the staged RRFS JEDI data to the following paths. We note that the same input data is used to run the LETKF test case for fv3jedi, so no bundle is created for that test specifically. More experiments will be added in the future. 
 ```
 RDASApp/build/rrfs-test/rundir-rrfs_fv3jedi_hyb_2022052619 # when DYCORE=FV3
 RDASApp/build/rrfs-test/rundir-rrfs_mpasjedi_2022052619_Ens3Dvar # when DYCORE=MPAS
