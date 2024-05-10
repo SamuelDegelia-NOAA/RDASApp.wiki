@@ -70,3 +70,6 @@ python fv3jedi_increment_fulldom.py
 ```
 
 Please note that sometimes you may have to run `module load EVA/$platform` twice. It should show (eva) to denote that the EVA conda environment has been activated. You can use this as a guide for visualizing your own results. 
+
+### Adding new ctests
+New ctests that use the same staged input data can be easily added through a two step process. First, a new yaml file needs to be created a put in `RDASApp/rrfs-test/testinput`. Second, you also need to modify `RDASApp/rrfs-test/CMakeLists.txt` under either the FV3_DYCORE or MPAS_DYCORE section, depending on which dynamical core this test is for. The new test name should be added under the `rrfs_${dycore}jedi_tests` list (the name will be the same as the new yaml file without the extension). Then, the corresponding executable also needs to be added under the `rrfs_${dycore}jedi_exes` list. Once these steps are done, you can rebuild RDASApp and run your new ctest. 
